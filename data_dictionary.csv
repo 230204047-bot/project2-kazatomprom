@@ -1,0 +1,13 @@
+name,meaning,type,unit,allowed_range,missing_code
+record_id,Unique record,integer,id,1-1460,blank
+date,Observation day,date,day,2025-01-01 to 2025-12-31,blank
+site,Fictional site,categorical,category,A-D,blank
+source,Supply origin,categorical,category,domestic/import,blank
+demand_t,Demand,float,tonnes,>=500,blank
+received_t,Received volume,float,tonnes,>=0,blank
+coverage,Received/demand,float,ratio,0.75-1.08,blank
+price_kzt_t,Unit price,float,KZT/t,>0,blank
+late,Late delivery,integer,binary,0 or 1,blank
+shortfall_pct,Modeled shortfall,float,percent,0-100,blank
+planned_index,Planned output index,float,index,100,blank
+actual_index,Modeled actual output index,float,index,0-100,blank
